@@ -3,7 +3,7 @@
 `src/collection.json` is the whole database: a flat array of entries, hand-maintained
 with help from the BGG API. There is no backend — Vite imports the JSON at build time.
 
-As of 2026-12-03: **229 entries** — 197 base games (168 owned, 28 wishlisted) and
+As of 2026-12-24: **231 entries** — 199 base games (170 owned, 28 wishlisted) and
 32 expansions.
 
 ## Entry shape
@@ -165,9 +165,9 @@ declines to flag things that merely look like expansions.
 - **An entry can be neither owned nor wishlisted.** BGG lists a collection item
   whose status flags are all zero, and such an entry renders in no filter view —
   only search reaches it, and it counts toward neither header figure. As of
-  2026-12-03 that is `Kenny G: Keepin' It Saxy Game` (`283217`).
-- **Header counts exclude expansions**, which is why it reads `168 owned` and not
-  `197`. The expansion total is shown as its own figure.
+  2026-12-24 that is `Kenny G: Keepin' It Saxy Game` (`283217`).
+- **Header counts exclude expansions**, which is why it reads `170 owned` and not
+  `199`. The expansion total is shown as its own figure.
 - **Search matches expansion names** and surfaces the base card with a `matched: …`
   line explaining why it appeared.
 
